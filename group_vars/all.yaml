@@ -1,0 +1,11 @@
+ansible_user: ec2-user
+ansible_password: DevOps321
+MONGODB_HOST: mongodb-dev.devopsprojects.fun
+CATALOGUE_HOST: catalogue-dev.devopsprojects.fun
+REDIS_HOST: redis-dev.devopsprojects.fun
+USER_HOST: user-dev.devopsprojects.fun
+CART_HOST: cart-dev.devopsprojects.fun
+MYSQL_HOST: mysql-dev.devopsprojects.fun
+SHIPPING_HOST: shipping-dev.devopsprojects.fun
+RABBITMQ_HOST: rabbitmq-dev.devopsprojects.fun
+PAYMENT_HOST: payment-dev.devopsprojects.fun
